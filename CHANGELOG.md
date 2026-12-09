@@ -1,5 +1,8 @@
 # Changelog
 
+## 6.1.0
+* Bump `java-stellar-sdk` from 6.0.0 to 6.1.0
+
 ## 6.0.0
 * Bump `java-stellar-sdk` from 5.0.0 to 6.0.0
 
